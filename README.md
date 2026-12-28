@@ -1,6 +1,6 @@
 # PublicReleases
 
-Installationspakete und Update-Verzeichnisse für Specula, Columba und Notula (Windows).
+Installationspakete und Update-Verzeichnisse für Specula, Columba, Notula und Offbeat (Windows).
 Der Quelltext der Programme liegt nicht in diesem Repository.
 
 ## Programme
@@ -29,11 +29,19 @@ an Claude Code übergeben, über die Zwischenablage oder einen MCP-Server. Die T
 
 Aktuelle Fassung: [Release „notula“](https://github.com/fkappen/PublicReleases/releases/tag/notula)
 
+### Offbeat
+
+Musiksammlung verwalten, automatisch taggen, abspielen und mit iPod classic, Rockbox und MP3-Playern abgleichen,
+ohne iTunes. Musik und Hörbücher dürfen auf dem PC, in OneDrive oder nur auf dem Gerät liegen.
+
+Aktuelle Fassung: [Release „offbeat“](https://github.com/fkappen/PublicReleases/releases/tag/offbeat)
+
 ## Installieren
 
 - **Specula, Columba:** `…-x64.msi` ausführen (Installation für alle Benutzer, braucht Administratorrechte) oder
   `…-portable-x64.zip` entpacken und die EXE starten.
 - **Notula:** `Notula-Setup-….exe` ausführen.
+- **Offbeat:** `Offbeat-Setup-….exe` ausführen (ohne Administratorrechte).
 
 Die Pakete sind nicht signiert. Windows SmartScreen warnt deshalb beim ersten Start: „Weitere Informationen“ ›
 „Trotzdem ausführen“.
@@ -49,6 +57,8 @@ Die installierten Programme fragen dieses Verzeichnis selbst nach neuen Fassunge
   und prüfen Größe und Prüfsumme, bevor sie es installieren. Die tägliche Prüfung lässt sich unter
   Einstellungen › Updates abschalten.
 - Notula liest `latest.yml` (electron-updater).
+- Offbeat liest `latest.json`, prüft Größe und Prüfsumme und installiert beim Beenden. Abschalten unter
+  Einstellungen › Updates.
 
 ## Für die Verteilung
 
@@ -58,6 +68,7 @@ Die Adressen sind fest und ändern sich mit neuen Fassungen nicht:
 https://github.com/fkappen/PublicReleases/releases/download/specula/latest.json
 https://github.com/fkappen/PublicReleases/releases/download/columba/latest.json
 https://github.com/fkappen/PublicReleases/releases/download/notula/latest.yml
+https://github.com/fkappen/PublicReleases/releases/download/offbeat/latest.json
 ```
 
 Die Pakete liegen unter derselben Adresse mit dem Dateinamen aus `latest.json` bzw. `latest.yml`.
